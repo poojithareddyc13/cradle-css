@@ -1,0 +1,111 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.7%;
+}
+
+body{
+
+    
+    background-color: black;
+
+}
+
+.cradle{
+    /* width: 500px; */
+    height: 20px;
+    background-color: transparent;
+    border-top: 10px solid ;
+     border-radius: 0.5rem;
+    background-color:magenta;
+    /* margin-bottom: 250px; */
+    display: flex;
+    gap: 2rem;
+
+}
+
+
+
+.stick{
+    width: 2px;
+    height: 100px;
+    background-color: magenta;
+    position: relative;
+
+
+
+
+    &::before{
+        content:"";
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        background-color: blue;
+        border-radius: 50%;
+        bottom: 0;
+        /* left: -500%; */
+       transform: translate(-50%) ; 
+       
+        
+    }
+}
+    
+
+  .sticksbox{
+    display: flex;
+    gap: 27px;
+    justify-content: center;
+    
+    }
+   .sticksbox div:first-child{
+    animation: leftswing 2s  linear  infinite ;
+    transform-origin: top left;
+   }
+
+@keyframes leftswing{
+    0%{
+        rotate: 0deg;
+    }
+    25%{
+        rotate: 40deg;
+    }
+    50%{
+        rotate: 0deg;
+    }
+    100%{
+        rotate: 0deg;
+    }
+} 
+
+.sticksbox div:last-child{
+     animation:rightswing 2s linear 1s  infinite ;  
+    transform-origin: top right;
+    
+}
+
+@keyframes rightswing{
+    0%{
+        rotate: 0deg;
+    }
+    25%{
+        rotate: -40deg;
+    }
+    50%{
+        rotate: 0deg;
+
+    }
+    100%{
+        rotate: 0deg;
+    }
+}
+    
+    
+    
+
+
